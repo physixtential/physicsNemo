@@ -1,5 +1,7 @@
 # PhysicsNeMo Getting Started
 
+> Nothing was built here. The smoke network lives in [fluid-upres-ml](https://github.com/physixtential/fluid-upres-ml) (private). See `STATUS.md`.
+
 This repository provides a template for getting started with **NVIDIA PhysicsNeMo** (formerly NVIDIA Modulus), a framework for building, training, and fine-tuning Physics-Informed Neural Networks (PINNs) and Physics AI models.
 
 ## Getting Started
